@@ -15,3 +15,5 @@ The project uses Lean 4.19.0 and the mathlib revision in lake-manifest.json. All
 The finite low-K root checks use the exact external verifier. The written proof supplies the combinatorial completeness argument for leaf insertion, the angular identities, the Jacobi spectral-measure representation, the partial-fraction assembly and the application back to the tree slices. The Lean project has no theorem stating real-rootedness of every six-prefix tree slice from its original definition.
 
 To print the axiom report after building, run `lake env lean Schett.lean`. The numeric seed proofs use kernel decision procedures. The proofs over the real numbers use standard Lean/mathlib foundations. The build prints the named theorem reports.
+
+The [captured axiom output](../results/lean-axioms.txt) is from the completed kernel check. The formal theorem for all six-prefix sign conditions depends on propext, Classical.choice and Quot.sound. The 360-tree seed identity has no axiom dependencies.

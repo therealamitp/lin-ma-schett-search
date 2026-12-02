@@ -1,4 +1,7 @@
 """Recompute the six-prefix theorem certificate or the complete finite layers."""
+if not __debug__:
+    raise RuntimeError("Run with Python assertions enabled for exact verification.")
+
 import argparse
 import json
 from pathlib import Path

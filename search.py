@@ -1,4 +1,7 @@
 """Replay entire layers, ordered first-block shards, or a seeded mixed panel."""
+if not __debug__:
+    raise RuntimeError("Run with Python assertions enabled for exact verification.")
+
 import argparse
 from collections import Counter
 from fractions import Fraction

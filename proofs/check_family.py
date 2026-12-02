@@ -1,4 +1,7 @@
 """Replay the all-k coefficient inequalities and compare spectral slices to trees."""
+if not __debug__:
+    raise RuntimeError("Run with Python assertions enabled for exact verification.")
+
 import json
 from math import comb
 from pathlib import Path

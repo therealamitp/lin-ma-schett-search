@@ -1,4 +1,7 @@
 """Explicit leaf insertion, forest removal and block insertion cross-checks."""
+if not __debug__:
+    raise RuntimeError("Run with Python assertions enabled for exact verification.")
+
 from collections import Counter
 from itertools import combinations, product
 from random import Random
