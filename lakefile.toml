@@ -1,5 +1,6 @@
 name = "schett"
 defaultTargets = ["Schett"]
+moreLeanArgs = ["-s", "65536"]
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4"

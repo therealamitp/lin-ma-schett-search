@@ -9,6 +9,7 @@ The project uses Lean 4.19.0 and the mathlib revision in lake-manifest.json. All
 | `Schett.sixPrefixSigns` | For each parameter tuple in the prefix table and all natural D,L with D≥4, L≥3 and L≤D+4, the eight strict inequalities in Section 4 hold over the reals. The Lean coefficient definition follows the three polynomial recurrence substitutions. |
 | `Schett.inner_remainder_pos` | The two linear endpoint inequalities imply strict positivity of the remainder at the smaller squared pole. |
 | `Schett.resolvent_bound` | An atomic measure of unit mass supported below S has resolvent at T>S bounded above by 1/(T−S). |
+| `Schett.split_pole`, `Schett.split_cubic`, `Schett.separator_signs` | Division by the separating quadratic gives the stated partial fractions for each old pole and the cubic term, with negative residues under the required sign conditions. |
 | `Schett.separated_residues_ne_zero` | A real linear function of strictly positive slope minus finitely many nonnegative simple residues at real poles cannot vanish off the real line. |
 
 The finite low-K root checks use the exact external verifier. The written proof supplies the combinatorial completeness argument for leaf insertion, the angular identities, the Jacobi spectral-measure representation, the partial-fraction assembly and the application back to the tree slices. The Lean project has no theorem stating real-rootedness of every six-prefix tree slice from its original definition.

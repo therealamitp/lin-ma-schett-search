@@ -15,7 +15,7 @@ import Schett.Certificates.Seed14
 import Schett.Certificates.Seed15
 import Schett.Certificates.Seed16
 import Schett.AllSeeds
-import Schett.Residues
+import Schett.Separation
 
 import Schett.RegionCover
 
@@ -75,3 +75,6 @@ end Schett
 #print axioms Schett.regionsSeed08
 #print axioms Schett.allSixSeedCounts
 #print axioms Schett.sixPrefixSigns
+#print axioms Schett.split_pole
+#print axioms Schett.split_cubic
+#print axioms Schett.separator_signs

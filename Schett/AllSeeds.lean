@@ -60,6 +60,6 @@ theorem allPrefixes : (compositions 6).length = 32 ∧
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem allSixSeedCounts : prefixData.all (fun (p,θ) => matchesSeed p θ) = true := by decide
+theorem allSixSeedCounts : prefixData.all (fun (p,θ) => matchesSeed p θ) = true := by decide +kernel
 
 end Schett

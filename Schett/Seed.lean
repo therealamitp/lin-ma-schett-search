@@ -8,16 +8,21 @@ inductive Forest where
   | cons (label : Nat) (children siblings : Forest)
   deriving DecidableEq, Repr, BEq
 
-/-- Insert a greatest-label leaf in each legal position in the ordered forest. -/
+def containsLabel (k : Nat) : Forest → Bool
+  | .nil => false
+  | .cons a c s => a == k || containsLabel k c || containsLabel k s
+
+/-- Insert the last preorder occurrence of the greatest label. It must be
+a leaf and its parent's last child. The inverse removes this unique leaf. -/
 def attach (k : Nat) : Forest → List Forest
   | .nil => [.cons k .nil .nil]
   | .cons a c s =>
-    (if k ≤ a then [.cons k .nil (.cons a c s)] else []) ++
-    (attach k c).map (fun u => .cons a u s) ++
+    (if containsLabel k s then [] else
+      (attach k c).map (fun u => .cons a u s)) ++
     (attach k s).map (fun u => .cons a c u)
 
 def grow (labels : List Nat) : List Forest :=
-  labels.foldl (fun fs k => (fs.flatMap (attach k)).eraseDups) [.nil]
+  labels.foldl (fun fs k => fs.flatMap (attach k)) [.nil]
 
 def roots : Forest → Nat
   | .nil => 0
